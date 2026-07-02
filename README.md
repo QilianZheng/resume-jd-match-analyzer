@@ -46,7 +46,9 @@ resume-jd-match-analyzer/
 |-- notebooks/
 |   |-- resume_jd_match_analysis.ipynb
 |-- assets/
-|   |-- .gitkeep
+|   |-- dashboard_overview.png
+|   |-- keyword_gap.png
+|   |-- match_report.png
 ```
 
 ## Installation
@@ -114,7 +116,7 @@ The app uses a hybrid rule-based and statistical approach:
 
 ## Screenshots
 
-Add screenshots after running the app:
+Screenshots below show the sample resume-to-job-description workflow:
 
 ![Dashboard overview](assets/dashboard_overview.png)
 
