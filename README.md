@@ -122,14 +122,3 @@ Add screenshots after running the app:
 
 ![Match report](assets/match_report.png)
 
-## Skills Demonstrated
-
-- Streamlit dashboard development
-- Modular Python application design
-- TXT, PDF, and DOCX text loading
-- Text preprocessing and keyword extraction
-- TF-IDF cosine similarity with scikit-learn
-- Rule-based scoring and transparent methodology design
-- Plotly charting and pandas table output
-- Markdown report generation
-- Truthfulness-aware product framing
