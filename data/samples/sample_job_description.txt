@@ -1,0 +1,26 @@
+Business Analyst / Data Analyst
+
+We are seeking an early-career Business Analyst or Data Analyst to support reporting, dashboard development, and decision support across business teams. The analyst will translate stakeholder questions into clear analysis, build dashboards, and communicate insights to non-technical partners.
+
+Responsibilities
+- Analyze business performance trends and identify root causes behind KPI changes.
+- Build Tableau or Power BI dashboards for recurring reporting needs.
+- Write SQL queries to extract, clean, and validate data from business databases.
+- Use Excel and Python to perform data analysis, segmentation, forecasting, and variance analysis.
+- Collaborate with stakeholders to gather requirements and document business processes.
+- Present findings, assumptions, and recommendations to managers and cross-functional partners.
+- Support pricing, revenue, margin, and market analysis projects when needed.
+- Contribute to product analytics work such as conversion, retention, funnel, and feature adoption analysis.
+
+Required Skills
+- SQL, Excel, and dashboard development experience.
+- Experience with Tableau or Power BI.
+- Familiarity with Python, pandas, or Jupyter notebooks.
+- Strong communication, documentation, and presentation skills.
+- Ability to translate business questions into analysis plans.
+- Understanding of KPIs, reporting, data visualization, and stakeholder management.
+
+Preferred Skills
+- Experience with financial modeling, budgeting, pricing, or revenue analysis.
+- Exposure to energy, commodity, oil and gas, or market analytics.
+- Familiarity with A/B testing, cohort analysis, product analytics, or retention analysis.

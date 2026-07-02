@@ -1,0 +1,38 @@
+Jordan Lee
+Analytics Student | Business Analytics and Data Visualization
+
+Summary
+Business analytics student with hands-on project experience in Python, SQL, Excel, Tableau, dashboarding, and stakeholder-focused reporting. Interested in business analyst, data analyst, BI analyst, financial data analyst, and energy analytics roles.
+
+Education
+B.S. in Business Analytics, State University
+Relevant coursework: statistics, database management, business intelligence, financial modeling, data visualization, operations analytics, and product analytics.
+
+Technical Skills
+- Python: pandas, numpy, scikit-learn, data cleaning, exploratory analysis
+- SQL: joins, aggregations, subqueries, KPI reporting
+- BI tools: Tableau dashboards, Excel pivot tables, charts, and lookup formulas
+- Analytics methods: trend analysis, forecasting, segmentation, variance analysis
+- Tools: Jupyter, Git, CSV files, relational database concepts
+
+Projects
+Sales Performance Dashboard
+- Built a Tableau dashboard to track revenue, margin, customer segment performance, and regional trends.
+- Created KPI views for business stakeholders and documented dashboard assumptions.
+- Used Excel and SQL queries to validate source data before visualization.
+
+Energy Market Analysis Project
+- Analyzed oil and gas market trends using Python and public commodity price data.
+- Cleaned CSV datasets, calculated moving averages, and presented market analysis findings.
+- Summarized risks, pricing changes, and demand indicators in a written report.
+
+Product Analytics Case Study
+- Studied user behavior and conversion patterns for a sample subscription product.
+- Used cohort analysis and retention metrics to identify churn risks.
+- Presented recommendations for improving feature adoption.
+
+Experience
+Business Analytics Intern, Example Student Consulting Group
+- Collaborated with a small team to gather requirements from campus stakeholders.
+- Automated weekly reporting templates in Excel.
+- Documented process improvement opportunities and presented findings to project sponsors.
